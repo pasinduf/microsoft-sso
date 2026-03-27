@@ -1,0 +1,168 @@
+:root {
+  color-scheme: light;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background:
+    radial-gradient(circle at top, rgba(14, 118, 168, 0.18), transparent 35%),
+    linear-gradient(135deg, #f5fbff 0%, #eef4f8 40%, #fdfdfd 100%);
+  color: #0f172a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.shell {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.hero-card {
+  width: min(100%, 640px);
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 28px;
+  padding: 40px;
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.12);
+  backdrop-filter: blur(12px);
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.76rem;
+  color: #0a66c2;
+  font-weight: 700;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.1rem, 5vw, 3.4rem);
+  line-height: 1;
+}
+
+.lede {
+  margin: 16px 0 28px;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: #334155;
+}
+
+.microsoft-button {
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #0a66c2, #004182);
+  color: #fff;
+  padding: 14px 22px;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    transform 160ms ease,
+    box-shadow 160ms ease;
+  box-shadow: 0 18px 30px rgba(10, 102, 194, 0.22);
+}
+
+.microsoft-button:hover {
+  transform: translateY(-1px);
+}
+
+.logout-button {
+  margin-left: 12px;
+  border: 1px solid rgba(15, 23, 42, 0.14);
+  border-radius: 999px;
+  background: #ffffff;
+  color: #0f172a;
+  padding: 14px 22px;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    transform 160ms ease,
+    background-color 160ms ease,
+    border-color 160ms ease;
+}
+
+.logout-button:hover {
+  transform: translateY(-1px);
+  background: #f8fafc;
+  border-color: rgba(15, 23, 42, 0.22);
+}
+
+.info-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  margin: 28px 0 0;
+}
+
+.info-grid div,
+.session-card {
+  border-radius: 18px;
+  padding: 18px;
+  background: #f8fbff;
+  border: 1px solid rgba(10, 102, 194, 0.1);
+}
+
+.info-grid dt {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #64748b;
+  margin-bottom: 6px;
+}
+
+.info-grid dd,
+.session-card span {
+  margin: 0;
+  color: #1e293b;
+}
+
+.session-card {
+  margin-top: 20px;
+  display: grid;
+  gap: 8px;
+}
+
+.candidate-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 999px;
+  object-fit: cover;
+  border: 3px solid rgba(10, 102, 194, 0.14);
+  margin-bottom: 4px;
+}
+
+.error-text {
+  margin: 16px 0 0;
+  color: #b91c1c;
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .microsoft-button,
+  .logout-button {
+    width: 100%;
+    margin-left: 0;
+    margin-top: 12px;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-card {
+    padding: 28px;
+    border-radius: 22px;
+  }
+}
